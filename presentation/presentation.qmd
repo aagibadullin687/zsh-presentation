@@ -1,7 +1,7 @@
 ---
 ## Author
 author:
-  name: АМ
+  name: Гибадуллин Адель
   affiliation:
     - name: Российский университет дружбы народов
       country: Российская Федерация
@@ -14,7 +14,7 @@ title: Настройка zsh
 subtitle: Специфика по сравнению с bash
 license: CC BY
 date: today
-date-format: "YYYY-MM-DD"
+date-format: "2026-03-20"
 ---
 
 # Вводная часть
